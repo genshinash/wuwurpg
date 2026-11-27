@@ -12,3 +12,6 @@ https://gh-proxy.org/https://github.com/fafa002/yf2025/blob/main/yiyifafa.txt
 https://iptv.445569.xyz/live.m3u
 
 https://gh-proxy.org/https://github.com/genshinash/wuwurpg/blob/main/yiyifafa.txt
+
+
+https://gh-proxy.org/https://github.com/mytv-android/iptv-api/blob/master/output/ipv4/result.m3u
